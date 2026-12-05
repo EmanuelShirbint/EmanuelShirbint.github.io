@@ -6,7 +6,7 @@
   <atom:link href="https://emanuelshirbint.github.io/research/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent scholarly research archive and author publication platform. Verified research works with publication and peer-review status.</description>
   <language>en</language>
-  <lastBuildDate>2026-08-18</lastBuildDate>
+  <lastBuildDate>2026-12-05</lastBuildDate>
   <item>
     <title>Bounded Recursive Self-Improvement Under Human Governance: Evidence from a Seven-Cycle Reinforcement Learning Contour Experiment</title>
     <link>https://emanuelshirbint.github.io/research/works/bounded-recursive-self-improvement/</link>
@@ -71,13 +71,13 @@
     <description>Large language models (LLMs) embedded in medical Patient Digital Twins (PDTs) exhibit a systemic vulnerability: they can generate fluent, narratively persuasive, yet abductively unsound clinical explanations. In this context, abductive soundness means that an explanation preserves mechanistic plausibility, temporal coherence, explicit handling of missing premises, and sensitivity to counter-eviden</description>
   </item>
   <item>
-    <title>TotalSpineSeg: Robust Spine Segmentation with Landmark-Based Labeling in MRI</title>
+    <title>TotalSpineSeg: automated whole-spine vertebral segmentation with high robustness to labeling errors</title>
     <link>https://emanuelshirbint.github.io/research/works/totalspineseg/</link>
     <guid isPermaLink="true">https://emanuelshirbint.github.io/research/works/totalspineseg/</guid>
     <dc:creator>Yehuda Warszawer, Nathan Molinier, Jan Valošek, Pierre-Louis Benveniste, Sandrine Bédard, Emanuel Shirbint, Feroze B. Mohamed, Charidimos Tsagkas, Shannon Kolind, Larry Lynd, Jiwon Oh, Alexandre Prat, Roger Tam, Anthony Traboulsee, Scott Patten, Lisa Eunyoung Lee, Anat Achiron, Julien Cohen-Adad</dc:creator>
-    <category>Preprint; associated conference work is not a journal peer-review record</category>
-    <pubDate>2025-03-16</pubDate>
-    <description>Accurate segmentation and labeling of spinal structures are essential for diagnosing and managing spinal pathologies. TotalSpineSeg uses cascaded nnU-Net models and landmark-guided iterative labeling to segment vertebrae, intervertebral discs, spinal cord, and spinal canal across MRI contrasts.</description>
+    <category>Peer-reviewed journal article · Empirical study</category>
+    <pubDate>2026-11-07</pubDate>
+    <description>A topology-constrained whole-spine segmentation and landmark-labeling study published in European Radiology and indexed in Crossref and PubMed. Earlier conference, preprint, and software manifestations retain their own statuses.</description>
   </item>
   <item>
     <title>Development of an interactive biosensing application for assessing finger dexterity</title>
